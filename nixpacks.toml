@@ -1,0 +1,17 @@
+[phases.build]
+cmds = [
+  "cd backend && npm install",
+  "npm install",
+  "npm run build"
+]
+
+[phases.start]
+cmds = ["cd backend && npm start"]
+
+[variables]
+NODE_ENV = "production"
+PORT = "5000"
+
+[static]
+# Serve the built frontend from dist directory
+guest = "./dist"
